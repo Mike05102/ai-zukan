@@ -4,5 +4,8 @@
   "assets": {
     "directory": "./public"
   },
-  "workers_dev": true
+  "workers_dev": true,
+  "build": {
+    "command": "python3 refresh_news.py"
+  }
 }
